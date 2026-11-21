@@ -1,13 +1,16 @@
 {
-  "versao": "09/11/2026 03:47",
-  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-09-11-2026_03-47.zip",
-  "sha256": "a078cc8c5e8826ddbb3647206408534cab6dab95c24c17d80e3f62938937d5c6",
-  "assinatura": "EGibHeJuz2UiXvdgfp4LFEVFDKcwZl3jj89DeJitV+TPaAWk7QYDLgCm/Z05EATIkZNQMahTDEQCPnaW+b4wAw==",
+  "versao": "21/11/2026 14:06",
+  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-21-11-2026_14-06.zip",
+  "sha256": "32407248a479c8b73cba850fe237a6b9b3cffca4ba9619a2dc2465bd00f0d084",
+  "assinatura": "9qDhtPGy9qjMxc6hmhO5Lauftgyk4gAZSXKt80cZ48fuYo9El4x36liWdCJZ8X9hdMNFRi8DD8XLwl7qHNCwBQ==",
   "novidades": [
-    "Fórmulas do Excel agora funcionam no Concrestats: mudou um valor, as contas que dependem dele são refeitas na hora, em todas as abas",
-    "Salvar guarda a fórmula e o resultado: a planilha reabre com tudo calculado, no Concrestats e no Excel",
-    "Planilha que abria com as fórmulas em branco agora abre calculada",
-    "Salvar como mantém fórmulas e formatação da planilha original"
+    "Pintura com significado: as cores do Excel aparecem na planilha e o botão Pintar pinta célula ou linhas com uma cor que tem nome (legenda em cima da planilha); a cor vai para o arquivo ao salvar",
+    "Rompimento de 28 dias abaixo do fck ganha a marca ▼ em vermelho e mostra quanto faltou",
+    "Agenda: botão Condições para mostrar só um cliente, obra, produto ou fck",
+    "A licença não se perde mais ao baixar uma versão nova em outra pasta",
+    "Ícones novos para exportar CSV e Excel",
+    "Gráficos de produção e crescimento com legenda, título nos eixos e a linha do zero; gráfico com séries mostra a caixinha de detalhes ao passar o mouse",
+    "Fórmula em português direto na planilha (=SOMA, =ARRED, =SE...), porcentagem e R$ como no Excel"
   ],
   "onde": "https://trello.com/c/QL8BmY8O",
   "canal": "estavel"
