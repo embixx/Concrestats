@@ -1,16 +1,12 @@
 {
-  "versao": "21/11/2026 14:06",
-  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-21-11-2026_14-06.zip",
-  "sha256": "32407248a479c8b73cba850fe237a6b9b3cffca4ba9619a2dc2465bd00f0d084",
-  "assinatura": "9qDhtPGy9qjMxc6hmhO5Lauftgyk4gAZSXKt80cZ48fuYo9El4x36liWdCJZ8X9hdMNFRi8DD8XLwl7qHNCwBQ==",
+  "versao": "03/12/2026 21:13",
+  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-03-12-2026_21-13.zip",
+  "sha256": "ea809b927318b92a8df9eb8b0467267bc10fdba830b1bccecbbf1d1536810a43",
+  "assinatura": "K5b0To/Ok6Hiqcwp/4cq72wOxjKSvC05+c2u9DSYmeOdUubHFFShfrxJxM/f5ppKcusj/44M1rDL7yZL54iZBA==",
   "novidades": [
-    "Pintura com significado: as cores do Excel aparecem na planilha e o botão Pintar pinta célula ou linhas com uma cor que tem nome (legenda em cima da planilha); a cor vai para o arquivo ao salvar",
-    "Rompimento de 28 dias abaixo do fck ganha a marca ▼ em vermelho e mostra quanto faltou",
-    "Agenda: botão Condições para mostrar só um cliente, obra, produto ou fck",
-    "A licença não se perde mais ao baixar uma versão nova em outra pasta",
-    "Ícones novos para exportar CSV e Excel",
-    "Gráficos de produção e crescimento com legenda, título nos eixos e a linha do zero; gráfico com séries mostra a caixinha de detalhes ao passar o mouse",
-    "Fórmula em português direto na planilha (=SOMA, =ARRED, =SE...), porcentagem e R$ como no Excel"
+    "Previsão › Por que deu baixo: nomes, dicas e valores em linguagem técnica (ex.: fc7 = 21,4 MPa; média da versão aos 7 dias = 26,0 MPa)",
+    "Selo da licença em todas as abas; legenda das cores na barra, ao lado de Cores e Pintar",
+    "Conta da empresa: as pessoas e os PINs do Acesso por função passam a valer em todos os computadores (Aparência e configurações › Pessoas e PIN)"
   ],
   "onde": "https://trello.com/c/QL8BmY8O",
   "canal": "estavel"
