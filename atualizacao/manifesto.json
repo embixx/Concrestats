@@ -1,12 +1,12 @@
 {
-  "versao": "10/12/2026 01:22",
-  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-10-12-2026_01-22.zip",
-  "sha256": "15d054e40b8d1e809e16f32a2d666ed530a4484fb67f12573908ee6da57e4b37",
-  "assinatura": "dMtAHRkTE6Xwk5JyZMLrS1CN7KnnNGE3Q72mURArSw667WUVWCPsSmsh7Od8Az0ly3AV3CM29/TEONXKCHCYDA==",
+  "versao": "10/12/2026 01:28",
+  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-10-12-2026_01-28.zip",
+  "sha256": "5e0fa530e6680876a8ae29ac71bf47ceaae2dfb0715d2ae9108aba8ae5dc2eb8",
+  "assinatura": "HVMpUKeGGjZT1/aMVYqDt/n2/c+Oh8odwh4gLbmY2WVZRzjfNhvQRWPQNhW3IS2dWiYjsvpAF8tVMuM53XiYDA==",
   "novidades": [
+    "Valor digitado como R$ 1.234,50 ou 15% entra na conta das fórmulas, como no Excel",
     "Fórmula mostra o resultado na hora ao confirmar a célula",
-    "Menu de cima numa linha só também em notebook (1024 a 1320 px)",
-    "Planilhas, Receitas e Gráficos mostram o nome da aba no lugar de 'alpha'"
+    "Menu de cima numa linha só também em notebook"
   ],
   "onde": "https://trello.com/c/QL8BmY8O",
   "canal": "estavel"
