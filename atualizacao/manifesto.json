@@ -1,12 +1,12 @@
 {
-  "versao": "09/12/2026 23:17",
-  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-09-12-2026_23-17.zip",
-  "sha256": "ae98bb8157ac6a50ef62d746b0a9a5423b0780a77839fe721c913b0a8130c799",
-  "assinatura": "U2sYF6raXgsDhue9hj2ks9/4b/hVGfIa2wYxrRTLRN0Ds7t1VohpZ4czrXKIx2XMmKSl+5ccrR1OIthbaqWuBg==",
+  "versao": "10/12/2026 01:22",
+  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-10-12-2026_01-22.zip",
+  "sha256": "15d054e40b8d1e809e16f32a2d666ed530a4484fb67f12573908ee6da57e4b37",
+  "assinatura": "dMtAHRkTE6Xwk5JyZMLrS1CN7KnnNGE3Q72mURArSw667WUVWCPsSmsh7Od8Az0ly3AV3CM29/TEONXKCHCYDA==",
   "novidades": [
-    "Fonte avancada por API funciona atras do proxy da empresa",
-    "A chave da API nao e' enviada para outro servidor se a API redirecionar",
-    "Resposta em CSV e' reconhecida mesmo sem .csv no endereco"
+    "Fórmula mostra o resultado na hora ao confirmar a célula",
+    "Menu de cima numa linha só também em notebook (1024 a 1320 px)",
+    "Planilhas, Receitas e Gráficos mostram o nome da aba no lugar de 'alpha'"
   ],
   "onde": "https://trello.com/c/QL8BmY8O",
   "canal": "estavel"
