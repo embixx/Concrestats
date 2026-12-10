@@ -1,10 +1,12 @@
 {
-  "versao": "08/12/2026 22:14",
-  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-08-12-2026_22-14.zip",
-  "sha256": "a7a1ebd895ee6442096a92d58ab006f3b5d90914196a2328fc86ab33f5435280",
-  "assinatura": "A/x8Wx1HYrx9pz9GClgAzaKyQ0ApVK9ah1uWGXpr4C3qOPBq97xR0rbb4os3PEF0GWXUv1y3RjLI2OHLnhjbAw==",
+  "versao": "09/12/2026 23:17",
+  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-09-12-2026_23-17.zip",
+  "sha256": "ae98bb8157ac6a50ef62d746b0a9a5423b0780a77839fe721c913b0a8130c799",
+  "assinatura": "U2sYF6raXgsDhue9hj2ks9/4b/hVGfIa2wYxrRTLRN0Ds7t1VohpZ4czrXKIx2XMmKSl+5ccrR1OIthbaqWuBg==",
   "novidades": [
-    "Atualização e conta da empresa funcionam em rede com proxy que pede login (caso da Usinop): o programa passa a usar a conexão do próprio Windows"
+    "Fonte avancada por API funciona atras do proxy da empresa",
+    "A chave da API nao e' enviada para outro servidor se a API redirecionar",
+    "Resposta em CSV e' reconhecida mesmo sem .csv no endereco"
   ],
   "onde": "https://trello.com/c/QL8BmY8O",
   "canal": "estavel"
