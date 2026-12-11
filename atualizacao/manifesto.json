@@ -1,10 +1,11 @@
 {
-  "versao": "11/12/2026 08:23",
-  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-11-12-2026_08-23.zip",
-  "sha256": "738667eb33cf6d1d6f35d8c04aec3b82ddcf70bb6ec65739a0a6fc8bd344ca11",
-  "assinatura": "IUkWfQKNwdsRMdCswCUGCyycM/dlroX2p56iOI3a1mYqGfUduT1yoTjkjAuuaikvZIhL34O1I3HmJodw4Z3fBQ==",
+  "versao": "11/12/2026 08:30",
+  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-11-12-2026_08-30.zip",
+  "sha256": "e2595d821021b20c0f5633c9f37e6b97b41004e686424b83eece43c135d611be",
+  "assinatura": "bZK8thfpjXZNHuy9VzpZLYL1HCmxtML3jfuEQg/kvS6yyCYNfgMaBtNj+YdPjN4tMTlckROv1dLaxGZSicH8Dw==",
   "novidades": [
-    "Recursos em teste voltam a aparecer so' na copia de quem testa"
+    "Inicio, Agenda, Painel, historico, importar da prensa, mandar e conferir o relatorio em todas as copias",
+    "Versao publica igual a completa, sem a aba Ensaio"
   ],
   "onde": "https://trello.com/c/QL8BmY8O",
   "canal": "estavel"
