@@ -1,12 +1,11 @@
 {
-  "versao": "11/12/2026 05:24",
-  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-11-12-2026_05-24.zip",
-  "sha256": "37484af54dbee92102f888e98b167237835734a5c3fe0ddf36f2a7e5aa7b47b7",
-  "assinatura": "VrC/gSziKErzO6NTkkM8okjmnW6l0V4u4H3jGmxenTReCvgdLp8yPIRVNP6I88INbkyBhcg3qa5i41qDs33uDA==",
+  "versao": "11/12/2026 08:04",
+  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-11-12-2026_08-04.zip",
+  "sha256": "9b70d885b91d122025a740c69ae57477cbbd3e0fa4992158885fc6f0d46d537a",
+  "assinatura": "hioaxhk6n0aT9Lgjc0rDZwRjNT6Mbu25gKI4RQMHMYExfo+IDap19eXq61XNf6doWtdmk3ZXJ5To3ty6y7YTDw==",
   "novidades": [
-    "Portal do cliente: publicar uma obra num link para a construtora (aparece no Relatorio quando o servidor estiver no ar)",
-    "Volume (m3) contado uma vez por nota fiscal em todas as telas",
-    "Planilha muito grande ou com valor absurdo nao deixa mais o Dashboard em branco"
+    "Inicio, Agenda, Ensaio, historico de alteracoes, importar da prensa, mandar para o cliente e conferir liberados em todas as copias",
+    "Sem o Painel, Analise e Dashboard ficam como abas normais"
   ],
   "onde": "https://trello.com/c/QL8BmY8O",
   "canal": "estavel"
