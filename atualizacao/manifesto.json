@@ -1,11 +1,11 @@
 {
-  "versao": "11/12/2026 08:30",
-  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-11-12-2026_08-30.zip",
-  "sha256": "e2595d821021b20c0f5633c9f37e6b97b41004e686424b83eece43c135d611be",
-  "assinatura": "bZK8thfpjXZNHuy9VzpZLYL1HCmxtML3jfuEQg/kvS6yyCYNfgMaBtNj+YdPjN4tMTlckROv1dLaxGZSicH8Dw==",
+  "versao": "12/12/2026 08:17",
+  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-12-12-2026_08-17.zip",
+  "sha256": "633529a45bee6e5d86cf4696acdce971d46c1b6209607ec87ab885b37bc02aae",
+  "assinatura": "ziL7arbyyfMr7x3uCJ0mkXNXVZNwhh39RhRfce1TweZnqwtw/L9Uo/9r21G6hCaAgVjYqiS9+vfgbd06xE+2Dw==",
   "novidades": [
-    "Inicio, Agenda, Painel, historico, importar da prensa, mandar e conferir o relatorio em todas as copias",
-    "Versao publica igual a completa, sem a aba Ensaio"
+    "Importar da prensa: CP com MPa 0 conta como pendente e recebe o resultado",
+    "A carga em tf vai junto para a coluna TNF"
   ],
   "onde": "https://trello.com/c/QL8BmY8O",
   "canal": "estavel"
