@@ -1,19 +1,12 @@
 {
-  "versao": "16/12/2026 02:08",
-  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-16-12-2026_02-08.zip",
-  "sha256": "4b3f756195b0128c326c4de4fabf2a6728d306312519154b8af6f59207f457b2",
-  "assinatura": "cN/ZCt5ie5PfLhaQClml0QAPOpSsX5ZugHo7aL+jItCewpThCr+kCWWNVx4ExMGdbDll6UI9xoDWONAXzuqpDw==",
+  "versao": "16/12/2026 02:52",
+  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-16-12-2026_02-52.zip",
+  "sha256": "6d64f931006a5c428ac60fa1cf2c9507847e52457ae28049ba6405fd685191c2",
+  "assinatura": "rPP7+hxX/yADo7LOY3cnIOMojlv4sGjKzfFSAU8XaSaA8FscRMvwdvIcA0b6Fm/gZ3hu2ncMdXYJIqIt4rb1AQ==",
   "novidades": [
-    "Adicionar linha: escolha acima ou abaixo da selecionada (também no clique direito)",
-    "Resultado de fórmula com 2 casas decimais na tela (a conta continua com o número inteiro)",
-    "Gráfico de barra/linha: só a lista de Séries, começando com uma",
-    "Botão Data Base passou a se chamar Abrir pasta",
-    "Todas as janelas rolam em tela pequena (8 de 11 cortavam o fim)",
-    "Ctrl+V cola um bloco copiado do Excel célula a célula",
-    "CORRIGIDO: inserir ou excluir linha numa planilha com fórmulas do Excel desalinhava as fórmulas e trocava valores de CP ao salvar",
-    "CORRIGIDO: com filtro ligado, Excluir linha do clique direito apagava uma linha escondida",
-    "CORRIGIDO: cor pintada não acompanhava a linha ao inserir ou excluir",
-    "Nova janela O que mudou: aparece depois de cada atualização e fica na engrenagem"
+    "Ordenar a planilha agora vale ao salvar, como no Excel, e as fórmulas vão junto com cada linha",
+    "CORRIGIDO: Ctrl+Z depois de ordenar desfazia também a última edição",
+    "CORRIGIDO: a seta para a direita passava da última coluna e travava o teclado da planilha"
   ],
   "onde": "https://trello.com/c/QL8BmY8O",
   "canal": "estavel"
