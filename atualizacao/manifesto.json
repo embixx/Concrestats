@@ -1,14 +1,13 @@
 {
-  "versao": "18/12/2026 17:43",
-  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-18-12-2026_17-43.zip",
-  "sha256": "b4ee430229e2b02d496c58a1f2b0fecaf0720646337c47d5f0f27daa680fe5a5",
-  "assinatura": "iFw/SzGeddogu7Sq5X2L48hd1jdVM7cXSIH5iOcMvBXNNjn9jp7EIVU51WWBI0t02HjWMZcE0hBBX3BaHD9YCw==",
+  "versao": "18/12/2026 19:03",
+  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-18-12-2026_19-03.zip",
+  "sha256": "dd46b9aa36f1805a26ddde17dce34e19960ed8566664d536c26d2a92e3de15f3",
+  "assinatura": "YfhNZflr5Ra2jucvzqzUbKildHBfzfcG+tNFNcX+5ax81j7XVwrtgvwZal1fNJkRbd8lwrKvZ3q5vsMnyWSOBQ==",
   "novidades": [
-    "Abrir pasta: todas as planilhas aparecem juntas e, ao salvar, cada uma volta para o seu próprio arquivo. A coluna ARQUIVO mostra de onde é cada linha e serve de filtro.",
-    "Salvar um CSV mantém o separador, o título e as células com NA. Só muda o que você editou.",
-    "Resultado de fórmula recalculado aparece sempre com 2 casas.",
-    "Ordenar e excluir uma linha logo em seguida não perde mais as fórmulas.",
-    "Os dados de acesso e os relatórios emitidos ficam separados por empresa no mesmo computador."
+    "A renovação da licença chega sozinha pela internet. Não precisa mais instalar arquivo a cada renovação.",
+    "Atualizar o programa ficou mais rápido: um clique em Atualizar agora já baixa e instala. Depois é só fechar e abrir.",
+    "Abrir pasta: todas as planilhas aparecem juntas e, ao salvar, cada uma volta para o seu próprio arquivo.",
+    "Salvar um CSV mantém o separador, o título e as células com NA."
   ],
   "onde": "https://trello.com/c/QL8BmY8O",
   "canal": "estavel"
