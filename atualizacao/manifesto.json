@@ -1,10 +1,15 @@
 {
-  "versao": "25/12/2026 02:04",
-  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-25-12-2026_02-04.zip",
-  "sha256": "7b5fc21e6daec8077d43dd9d49f3178fd8db43479bcc2ed76edbc6976a09e7d6",
-  "assinatura": "3ABsRnl9TYU8sFoxXgSVHo5vYJ1tGGdFjkk0AOlk5pNakXQK4SXOzrXj3NOi5pwspe3gEGxMK7bKz+UpRrlPBw==",
+  "versao": "31/12/2026 18:28",
+  "arquivo": "https://raw.githubusercontent.com/embixx/Concrestats/main/atualizacao/patch-31-12-2026_18-28.zip",
+  "sha256": "b7bc9c83935d1507138919e313e842d0f8b052f889ddc3c07d352610ecbab5b7",
+  "assinatura": "kYnDM3e9t93e51XezcC/Lt6iNc9AmqjO3JplAPdGvU2EK3n0yc8RPYY2Z1dLCKTeqSWaMbL3sFoh2PKQ7AouCg==",
   "novidades": [
-    "O que mudou: as atualizações aparecem em ordem, da mais antiga para a mais nova."
+    "O programa não busca mais nada no Google: as fontes vêm junto, e a tela e o PDF saem iguais mesmo sem internet.",
+    "Conformidade: com menos de 20 exemplares o fck estimado aparece como indicativo, sem \"Atende\" ou \"Não atende\", como pede a NBR 12655.",
+    "Previsão e relatório de conformidade avisam que o cálculo não substitui o ensaio aos 28 dias nem o responsável técnico.",
+    "Portal do cliente: a tela mostra quais colunas vão para o link e avisa quando a planilha não tem coluna de cliente.",
+    "Período de teste passou de 15 para 30 dias.",
+    "Termos de uso, privacidade e licenças de terceiros na engrenagem."
   ],
   "onde": "https://trello.com/c/QL8BmY8O",
   "canal": "estavel"
